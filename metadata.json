@@ -1,0 +1,6 @@
+{
+  "name": "Beyond Context-Free: Teori Bahasa & Otomata",
+  "description": "Website edukasi interaktif satu halaman tentang Formal Language & Automata Theory untuk mahasiswa S1 Informatika.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
